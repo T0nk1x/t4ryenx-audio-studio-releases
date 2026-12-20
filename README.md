@@ -1,4 +1,4 @@
-# T4ryenx Audio Studio (`v1.0.22`) — by T4ryenx
+# T4ryenx Audio Studio (`v1.0.23`) — by T4ryenx
 
 แอป Windows Desktop สำหรับเตรียมไฟล์เสียงและมิกซ์ความยาวสูง ให้ผ่านขีดจำกัด **7 นาที / 20 MB** ของ Roblox แบบอัตโนมัติ อัพโหลดผ่าน **Roblox Open Cloud API** (พร้อมศูนย์เช็กสถานะ Moderation + ตัวช่วยอุทธรณ์ + สแกนลบเพลงเสียออกจากแมพ) และซิงค์เข้า **`MusicCatalog` / `GANG GANG.Config`** ใน **Roblox Studio** ได้ทันทีใน 1 คลิก
 
@@ -50,7 +50,7 @@
   - อ่านเพลงทั้งหมดจาก `Config.Songs` และ `Config.DJSongs` ใน Studio แล้วเช็กสถานะ เพื่อตรวจหาเพลงที่โดน Roblox ลบหรือ `Rejected` และติ๊กลบ (รวมทั้งชุด Mix) ออกจากแมพได้อัตโนมัติ
 
 ### 4. Dance / Animation Bulk Studio (`ท่าเต้น (Bulk)`)
-- **นำเข้า & อัพโหลดท่าเต้นจำนวนมาก (รองรับ 700+ ท่า):** วางโค้ด Lua / Config จากแมพอื่น, ลากไฟล์ `.rbxm`/`.rbxmx` หลายร้อยไฟล์พร้อมกัน หรือดึงจาก Selection ใน Roblox Studio
+- **นำเข้า & อัพโหลดท่าเต้นจำนวนมาก (รองรับ 700+ ท่า):** วางโค้ด Lua / Config จากแมพอื่น, ลากไฟล์ `.rbxm`/`.rbxmx`/`.zip` เข้ามาทีเดียว (แตก `.zip` และจับคู่เข้ากับโค้ด Lua ให้อัตโนมัติ) หรือดึงจาก Selection ใน Roblox Studio
 - **ดาวน์โหลด `.rbxm` & อัพโหลดเข้าชุมชนอัตโนมัติ:** ผ่าน Roblox Open Cloud API อย่างปลอดภัย มี Pause/Resume, กันอัพซ้ำ และหน่วงเวลาหลบ Rate Limit อัตโนมัติ
 - **พร้อมใช้ใน Script ทันที:** แทนที่ ID เก่า → ID ใหม่ของชุมชนกลับลงในโค้ด Lua เดิม หรือสร้าง `DanceCatalog` ซิงค์เข้า Roblox Studio ได้ใน 1 คลิก
 
