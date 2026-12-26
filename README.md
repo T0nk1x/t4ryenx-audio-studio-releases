@@ -1,4 +1,4 @@
-# T4ryenx Audio Studio (`v1.0.24`) — by T4ryenx
+# T4ryenx Audio Studio (`v1.0.25`) — by T4ryenx
 
 แอป Windows Desktop สำหรับเตรียมไฟล์เสียงและมิกซ์ความยาวสูง ให้ผ่านขีดจำกัด **7 นาที / 20 MB** ของ Roblox แบบอัตโนมัติ อัพโหลดผ่าน **Roblox Open Cloud API** (พร้อมศูนย์เช็กสถานะ Moderation + ตัวช่วยอุทธรณ์ + สแกนลบเพลงเสียออกจากแมพ) และซิงค์เข้า **`MusicCatalog` / `GANG GANG.Config`** ใน **Roblox Studio** ได้ทันทีใน 1 คลิก
 
