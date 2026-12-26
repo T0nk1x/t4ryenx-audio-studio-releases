@@ -1,4 +1,4 @@
-# T4ryenx Audio Studio (`v1.0.27`) — by T4ryenx
+# T4ryenx Audio Studio (`v1.1.0`) — by T4ryenx
 
 แอป Windows Desktop สำหรับเตรียมไฟล์เสียงและมิกซ์ความยาวสูง ให้ผ่านขีดจำกัด **7 นาที / 20 MB** ของ Roblox แบบอัตโนมัติ อัพโหลดผ่าน **Roblox Open Cloud API** (พร้อมศูนย์เช็กสถานะ Moderation + ตัวช่วยอุทธรณ์ + สแกนลบเพลงเสียออกจากแมพ) และซิงค์เข้า **`MusicCatalog` / `GANG GANG.Config`** ใน **Roblox Studio** ได้ทันทีใน 1 คลิก
 
@@ -22,9 +22,11 @@
   - ปรับ **Speed เอง (`1.0x – 5.0x` / `PlaybackSpeed 1.0 – 0.20`)** หรือระบุ **จำนวน Part เป้าหมาย** เพื่อแบ่งความยาวเท่ากันทุก Part (ไม่เกิน 6:50 นาที / 19.5 MB)
   - เพลงสั้นกว่า 6:50 นาที **คง `1.0x` อัตโนมัติ** (ปิดได้) และถ้ามีแค่ 1 Part ระบบจะ **ไม่ใส่ `[P1/1]` ต่อท้ายชื่อ** ให้อัตโนมัติ
   - ตั้งชื่อท่อนอัตโนมัติแบบ `ชื่อเพลง 1.1`, `1.2`, `1.3` ตรงตามรูปแบบ `Config.DJSongs`
-- **คุณภาพเสียงสูงสุด + ฟังเสียงจริงก่อนอัพ:**
-  - ประมวลผลเสียงด้วย **Tape-Style Resampling (48kHz)** + **Loudness Normalization (-14 LUFS)** + **OGG Vorbis 48kHz (Gapless)** (สลับเป็น MP3 320kbps ได้)
-  - **Nyquist Quality Meter** และ **Roblox Playback Preview** จำลองเสียงจริงเมื่อเล่นด้วย `PlaybackSpeed` ในแมพ
+- **Audio Engine v2 (คุณภาพเสียงระดับ Mastering + กันแตกเวลาบูสในแมพ):**
+  - ประมวลผลเสียงด้วย **2-Pass Linear Loudnorm + 20Hz Highpass + SoXR Resample + True-Peak Safety Limiter**
+  - เลือก **Mastering Presets:** `Map-Boost Safe` (`-16 LUFS / -2.5 dBTP` ค่าเริ่มต้นใหม่), `Balanced Studio` (`-14 LUFS`), และ `Pure / Original`
+  - **Smart Adaptive OGG (`q8–q9`)** พร้อมตัวเลือก **FLAC / WAV** สำหรับไฟล์สั้น (แปลง fallback เป็น OGG อัตโนมัติหากเกิน 19.5 MB) และดึง YouTube แบบ **Opus-First**
+  - **Auto Audio QC (`LUFS` / `True Peak` / `Clips`)** + **A/B Preview Player** (สลับฟังเทียบวิต่อวิ `แปลงแล้ว vs ต้นฉบับ`) และ **จำลองบูสเสียงในแมพ (`1x–3x`)** พร้อมไฟเตือน `CLIP!`
 
 ### 2. อัพโหลด Open Cloud & ศูนย์ตรวจสอบ/อุทธรณ์ (`2. รอตรวจสอบ / อุทธรณ์`)
 - **อัพโหลด Roblox Open Cloud Assets API v1:**
