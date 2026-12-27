@@ -1,4 +1,4 @@
-# T4ryenx Audio Studio (`v1.1.0`) — by T4ryenx
+# T4ryenx Audio Studio (`v1.1.1`) — by T4ryenx
 
 แอป Windows Desktop สำหรับเตรียมไฟล์เสียงและมิกซ์ความยาวสูง ให้ผ่านขีดจำกัด **7 นาที / 20 MB** ของ Roblox แบบอัตโนมัติ อัพโหลดผ่าน **Roblox Open Cloud API** (พร้อมศูนย์เช็กสถานะ Moderation + ตัวช่วยอุทธรณ์ + สแกนลบเพลงเสียออกจากแมพ) และซิงค์เข้า **`MusicCatalog` / `GANG GANG.Config`** ใน **Roblox Studio** ได้ทันทีใน 1 คลิก
 
@@ -45,8 +45,9 @@
 - **ปรับแต่งก่อนส่ง & แก้ไขโค้ด Luau สด:**
   - **Batch Cover & Speed Overrides:** เปลี่ยนรูปปกทั้งชุด หรือขยับ/กำหนด `PlaybackSpeed` ก่อนส่งเข้า Studio ได้ทันที
   - **Editable Live Luau Preview:** แก้ไขโค้ด Luau ในช่อง Preview ได้โดยตรงและส่งโค้ดที่แก้เข้า Studio ทันที (หรือกดรีเซ็ตกลับอัตโนมัติ)
-- **ซิงค์เข้าแมพแบบ Surgical Insert:**
+- **ซิงค์เข้าแมพแบบ Surgical Insert, Replace In-Place & จัดเรียง A–Z อัตโนมัติ:**
   - **โหมด `GANG GANG Config`:** แทรกเฉพาะแถวใหม่เข้า `Config.Songs`, `Config.DJSongs` และ `Config.Playlists` โดย **ไม่แตะต้องโค้ดส่วนอื่นของไฟล์ Config** และรองรับ `Ctrl+Z` (Undo)
+  - **แทนที่เพลงที่กู้มาในตำแหน่งเดิมอัตโนมัติ:** เพลงที่กู้จากหน้าตรวจสอบจะแทนที่บรรทัดเดิมและสลับ ID เดิมใน `Config.Playlists` ทันที (รองรับทั้งเพลงเดี่ยวและ DJ Mix หลายพาร์ท) พร้อม **เรียงลำดับ `Config.Songs` / `Config.DJSongs` แบบ A–Z** (ศิลปินก่อน แล้วตามด้วยชื่อเพลง แบบ Natural Order)
   - รองรับ Profile แบบ `Nested`, `Flat`, `Custom Template`, Export `.rbxmx` และ Copy Luau
 - **สแกน & ลบเพลงที่โดน Roblox ลบออกจากแมพ:**
   - อ่านเพลงทั้งหมดจาก `Config.Songs` และ `Config.DJSongs` ใน Studio แล้วเช็กสถานะ เพื่อตรวจหาเพลงที่โดน Roblox ลบหรือ `Rejected` และติ๊กลบ (รวมทั้งชุด Mix) ออกจากแมพได้อัตโนมัติ
